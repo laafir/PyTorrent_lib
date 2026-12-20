@@ -8,7 +8,7 @@ The project provides a simple graphical interface for downloading and managing f
 
 Instead of downloading a file from a single central server, BitTorrent allows users to download pieces of a file from multiple peers in the network and combine them into the complete file.
 
-<img src="images/image-91.png" alt="Logo" width="300" />
+<img src="images/image-91.png" alt="Logo" width="600" />
 
 ## Features
 
