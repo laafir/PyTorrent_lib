@@ -79,7 +79,7 @@ Official documentation: https://docs.astral.sh/uv/
 Open your terminal and run:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/laafir/PyTorrent_lib.git
 ```
 
 Navigate into the project directory:
